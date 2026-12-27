@@ -1,0 +1,1393 @@
+{
+  "format": "r6studio-pro-db",
+  "version": 1,
+  "description": "Rainbow Six Siege professional player settings. Values are transcribed from the cited source; null means the source did not show the value. Add more players by dropping additional *.json files with the same format into this folder.",
+  "players": [
+    {
+      "id": "brid-falcons-esports",
+      "name": "BriD",
+      "team": "Falcons Esports",
+      "country": "France",
+      "region": "Europe",
+      "dpi": 400,
+      "horizontal": 6.0,
+      "vertical": 6.0,
+      "multiplier": 0.02,
+      "fov": 90.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 58,
+        "2.5x": 87,
+        "3.5x": 89,
+        "5x": 105,
+        "12x": 161
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "yuzus-falcons-esports",
+      "name": "Yuzus",
+      "team": "Falcons Esports",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "dpi": 400,
+      "horizontal": 12.0,
+      "vertical": 12.0,
+      "multiplier": 0.02,
+      "fov": 84.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 28
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "solotov-falcons-esports",
+      "name": "Solotov",
+      "team": "Falcons Esports",
+      "country": "Turkey",
+      "region": "Europe",
+      "dpi": 400,
+      "horizontal": 12.0,
+      "vertical": 12.0,
+      "multiplier": 0.02,
+      "fov": 84.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 28,
+        "2.5x": 28,
+        "3.5x": 28,
+        "5x": 28,
+        "12x": 28
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "likefac-falcons-esports",
+      "name": "LikEfac",
+      "team": "Falcons Esports",
+      "country": "France",
+      "region": "Europe",
+      "dpi": 400,
+      "horizontal": 9.0,
+      "vertical": 9.0,
+      "multiplier": null,
+      "fov": null,
+      "aspectRatio": "16:9",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": null,
+      "ads": null,
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source did not show a mouse multiplier, so cm/360 cannot be calculated."
+    },
+    {
+      "id": "cyber-faze-clan",
+      "name": "Cyber",
+      "team": "FaZe Clan",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 800,
+      "horizontal": 10.0,
+      "vertical": 10.0,
+      "multiplier": null,
+      "fov": 90.0,
+      "aspectRatio": "16:10",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 55,
+        "2.5x": 55,
+        "3.5x": 55,
+        "5x": 55,
+        "12x": 55
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source lists two FaZe Clan players named Cyber with different settings; both are shown exactly as listed. The source did not show a mouse multiplier, so cm/360 cannot be calculated."
+    },
+    {
+      "id": "vitaking-faze-clan",
+      "name": "VITAKING",
+      "team": "FaZe Clan",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 8.0,
+      "vertical": 8.0,
+      "multiplier": null,
+      "fov": 90.0,
+      "aspectRatio": "16:9",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 31,
+        "2.5x": 31,
+        "3.5x": 31,
+        "5x": 31,
+        "12x": 31
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source did not show a mouse multiplier, so cm/360 cannot be calculated."
+    },
+    {
+      "id": "soulz1-faze-clan",
+      "name": "Soulz1",
+      "team": "FaZe Clan",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 9.0,
+      "vertical": 9.0,
+      "multiplier": 0.02,
+      "fov": 90.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 2000,
+      "windowsSensitivity": 5,
+      "ads": {
+        "1x": 34,
+        "2.5x": 48
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "cyber-faze-clan-2",
+      "name": "Cyber",
+      "team": "FaZe Clan",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 800,
+      "horizontal": 5.0,
+      "vertical": 5.0,
+      "multiplier": 0.02,
+      "fov": 90.0,
+      "aspectRatio": "16:9",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 35,
+        "2.5x": 59
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source lists two FaZe Clan players named Cyber with different settings; both are shown exactly as listed."
+    },
+    {
+      "id": "handyy-faze-clan",
+      "name": "Handyy",
+      "team": "FaZe Clan",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 9.0,
+      "vertical": 9.0,
+      "multiplier": 0.02,
+      "fov": 90.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 25,
+        "2.5x": 49
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "cameram4n-g2-esports",
+      "name": "cameram4n",
+      "team": "G2 Esports",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 600,
+      "horizontal": 8.0,
+      "vertical": 8.0,
+      "multiplier": 0.02,
+      "fov": 90.0,
+      "aspectRatio": "16:9",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 35,
+        "2.5x": 61,
+        "3.5x": 62,
+        "5x": 63,
+        "12x": 67
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "doki-g2-esports",
+      "name": "Doki",
+      "was": [
+        "creator:doki"
+      ],
+      "team": "G2 Esports",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "dpi": 400,
+      "horizontal": 12,
+      "vertical": 12,
+      "multiplier": 0.02,
+      "fov": 84,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 28,
+        "2.5x": 61
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "R6Sens",
+        "url": "https://www.r6sens.com/player/8",
+        "retrieved": "2026-12-27"
+      },
+      "lastVerified": "2026-12-27",
+      "asOf": "2026-10-08",
+      "notes": ""
+    },
+    {
+      "id": "alem4o-g2-esports",
+      "name": "Alem4oR6",
+      "was": [
+        "creator:alem4or6"
+      ],
+      "team": "G2 Esports",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 12,
+      "vertical": 12,
+      "multiplier": 0.02,
+      "fov": 90,
+      "aspectRatio": "3:2",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 31,
+        "2.5x": 45
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "R6Sens",
+        "url": "https://www.r6sens.com/player/10",
+        "retrieved": "2026-12-27"
+      },
+      "lastVerified": "2026-12-27",
+      "asOf": "2026-09-18",
+      "notes": ""
+    },
+    {
+      "id": "shaiiko-g2-esports",
+      "name": "Shaiiko",
+      "was": [
+        "creator:shaiiko"
+      ],
+      "team": "G2 Esports",
+      "country": "France",
+      "region": "Europe",
+      "dpi": 400,
+      "horizontal": 12,
+      "vertical": 12,
+      "multiplier": 0.02,
+      "fov": 84,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 2000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 35,
+        "2.5x": 61
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net",
+        "url": "https://prosettings.net/players/shaiiko/",
+        "retrieved": "2026-12-27"
+      },
+      "lastVerified": "2026-12-27",
+      "asOf": "2026-11-03",
+      "notes": ""
+    },
+    {
+      "id": "benjamaster-g2-esports",
+      "name": "Benjamaster",
+      "was": [
+        "creator:benjamaster2k"
+      ],
+      "team": "G2 Esports",
+      "country": "Denmark",
+      "region": "Europe",
+      "dpi": 800,
+      "horizontal": 6,
+      "vertical": 6,
+      "multiplier": 0.02,
+      "fov": 90,
+      "aspectRatio": "3:2",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 58,
+        "2.5x": 102,
+        "3.5x": 103,
+        "5x": 105,
+        "12x": 161
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "R6Sens",
+        "url": "https://www.r6sens.com/player/9",
+        "retrieved": "2026-12-27"
+      },
+      "lastVerified": "2026-12-27",
+      "asOf": "2026-10-20",
+      "notes": ""
+    },
+    {
+      "id": "dan-virtus-pro",
+      "name": "dan",
+      "team": "Virtus.pro",
+      "country": "Russia",
+      "region": "Europe",
+      "dpi": 1600,
+      "horizontal": 5.0,
+      "vertical": 5.0,
+      "multiplier": 0.02,
+      "fov": 90.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 32,
+        "2.5x": 55,
+        "3.5x": 56,
+        "5x": 57,
+        "12x": 87
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "p4sh4-virtus-pro",
+      "name": "P4sh4",
+      "team": "Virtus.pro",
+      "country": "Russia",
+      "region": "Europe",
+      "dpi": 800,
+      "horizontal": 6.0,
+      "vertical": 6.0,
+      "multiplier": 0.02,
+      "fov": 90.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 58,
+        "2.5x": 102,
+        "3.5x": 103,
+        "5x": 105,
+        "12x": 161
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "always-virtus-pro",
+      "name": "Always",
+      "team": "Virtus.pro",
+      "country": "Russia",
+      "region": "Europe",
+      "dpi": 400,
+      "horizontal": 10.0,
+      "vertical": 10.0,
+      "multiplier": null,
+      "fov": 90.0,
+      "aspectRatio": "16:10",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 28,
+        "2.5x": 48,
+        "3.5x": 48,
+        "5x": 50,
+        "12x": 77
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source did not show a mouse multiplier, so cm/360 cannot be calculated."
+    },
+    {
+      "id": "sheppard-virtus-pro",
+      "name": "ShepparD",
+      "team": "Virtus.pro",
+      "country": "Russia",
+      "region": "Europe",
+      "dpi": 800,
+      "horizontal": 9.0,
+      "vertical": 9.0,
+      "multiplier": 0.02,
+      "fov": 82.0,
+      "aspectRatio": "16:10",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 30,
+        "2.5x": 51,
+        "3.5x": 52,
+        "5x": 52,
+        "12x": 80
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "karzheka-virtus-pro",
+      "name": "karzheka",
+      "team": "Virtus.pro",
+      "country": "Estonia",
+      "region": "Europe",
+      "dpi": 1600,
+      "horizontal": 32.0,
+      "vertical": 32.0,
+      "multiplier": 0.002,
+      "fov": 90.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 500,
+      "windowsSensitivity": 3,
+      "ads": {
+        "1x": 38,
+        "2.5x": 66,
+        "3.5x": 67,
+        "5x": 68,
+        "12x": 104
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "nesk-team-liquid",
+      "name": "Nesk",
+      "team": "Team Liquid",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 800,
+      "horizontal": 5.0,
+      "vertical": 5.0,
+      "multiplier": 0.02,
+      "fov": 84.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 30,
+        "2.5x": 52,
+        "3.5x": 52,
+        "5x": 53,
+        "12x": 65
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "felipox-team-liquid",
+      "name": "FelipoX",
+      "team": "Team Liquid",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 10.0,
+      "vertical": 10.0,
+      "multiplier": null,
+      "fov": 90.0,
+      "aspectRatio": "3:2",
+      "resolution": "1920x1080",
+      "pollingRate": 2000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 28,
+        "2.5x": 45,
+        "5x": 63
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source lists a mouse multiplier of 0.002, which does not fit the other values, so it is left unknown."
+    },
+    {
+      "id": "nade-team-liquid",
+      "name": "nade",
+      "team": "Team Liquid",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 10.0,
+      "vertical": 10.0,
+      "multiplier": null,
+      "fov": 90.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 30,
+        "2.5x": 49
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source did not show a mouse multiplier, so cm/360 cannot be calculated."
+    },
+    {
+      "id": "jv92-team-liquid",
+      "name": "jv92",
+      "team": "Team Liquid",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 10.0,
+      "vertical": 10.0,
+      "multiplier": null,
+      "fov": 90.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 2000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 28,
+        "2.5x": 45,
+        "5x": 63
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source lists a mouse multiplier of 0.002, which does not fit the other values, so it is left unknown."
+    },
+    {
+      "id": "herdsz-furia",
+      "name": "Herdsz",
+      "team": "FURIA",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 12.0,
+      "vertical": 12.0,
+      "multiplier": null,
+      "fov": 90.0,
+      "aspectRatio": "3:2",
+      "resolution": "1920x1080",
+      "pollingRate": 4000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 24,
+        "2.5x": 45,
+        "5x": 63
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source did not show a mouse multiplier, so cm/360 cannot be calculated."
+    },
+    {
+      "id": "kheyze-furia",
+      "name": "Kheyze",
+      "team": "FURIA",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 11.0,
+      "vertical": 11.0,
+      "multiplier": null,
+      "fov": 84.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 4000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 29,
+        "2.5x": 49,
+        "3.5x": 49,
+        "5x": 50,
+        "12x": 50
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source did not show a mouse multiplier, so cm/360 cannot be calculated."
+    },
+    {
+      "id": "volpz-furia",
+      "name": "volpz",
+      "team": "FURIA",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 10.0,
+      "vertical": 10.0,
+      "multiplier": null,
+      "fov": null,
+      "aspectRatio": "16:9",
+      "resolution": "2560x1440",
+      "pollingRate": 4000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 28,
+        "2.5x": 47,
+        "3.5x": 52,
+        "5x": 54,
+        "12x": 84
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source did not show a mouse multiplier, so cm/360 cannot be calculated."
+    },
+    {
+      "id": "eddy-cloud9",
+      "name": "Eddy",
+      "team": "Cloud9",
+      "country": null,
+      "region": null,
+      "dpi": 400,
+      "horizontal": 12.0,
+      "vertical": 12.0,
+      "multiplier": 0.02,
+      "fov": 84.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 35,
+        "2.5x": 35,
+        "3.5x": 35,
+        "5x": 35,
+        "12x": 35
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "Country not recorded: the flag data for this row could not be read reliably."
+    },
+    {
+      "id": "centir-cloud9",
+      "name": "Centir",
+      "team": "Cloud9",
+      "country": null,
+      "region": null,
+      "dpi": 400,
+      "horizontal": 6.0,
+      "vertical": 6.0,
+      "multiplier": null,
+      "fov": 87.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 4000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 35,
+        "2.5x": 65
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "Country not recorded: the flag data for this row could not be read reliably. The source lists a mouse multiplier of 0.002, which does not fit the other values, so it is left unknown."
+    },
+    {
+      "id": "ewzy-cloud9",
+      "name": "Ewzy",
+      "team": "Cloud9",
+      "country": null,
+      "region": null,
+      "dpi": 400,
+      "horizontal": 8.0,
+      "vertical": 8.0,
+      "multiplier": 0.02,
+      "fov": 84.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 2000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 35,
+        "2.5x": 35,
+        "3.5x": 35,
+        "5x": 35,
+        "12x": 35
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "Country not recorded: the flag data for this row could not be read reliably."
+    },
+    {
+      "id": "monk-cloud9",
+      "name": "Monk",
+      "team": "Cloud9",
+      "country": null,
+      "region": null,
+      "dpi": 400,
+      "horizontal": 12.0,
+      "vertical": 12.0,
+      "multiplier": null,
+      "fov": 90.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 2000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 35,
+        "2.5x": 45
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "Country not recorded: the flag data for this row could not be read reliably. The source lists a mouse multiplier of 0.002, which does not fit the other values, so it is left unknown."
+    },
+    {
+      "id": "panbazou-cloud9",
+      "name": "Panbazou",
+      "team": "Cloud9",
+      "country": null,
+      "region": null,
+      "dpi": 1600,
+      "horizontal": 34.0,
+      "vertical": 34.0,
+      "multiplier": 0.002,
+      "fov": 87.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 29,
+        "2.5x": 54
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "Country not recorded: the flag data for this row could not be read reliably."
+    },
+    {
+      "id": "deapek-fnatic",
+      "name": "Deapek",
+      "team": "Fnatic",
+      "country": "Netherlands",
+      "region": "Europe",
+      "dpi": 800,
+      "horizontal": 5.0,
+      "vertical": 5.0,
+      "multiplier": 0.02,
+      "fov": 90.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 58,
+        "2.5x": 98,
+        "3.5x": 99,
+        "5x": 101,
+        "12x": 154
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "kendrew-wolves-esports",
+      "name": "Kendrew",
+      "team": "Wolves Esports",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "dpi": 400,
+      "horizontal": 9.0,
+      "vertical": 9.0,
+      "multiplier": 0.02,
+      "fov": 84.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 51,
+        "2.5x": 51,
+        "3.5x": 51,
+        "5x": 51,
+        "12x": 51
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "paluh-w7m-esports",
+      "name": "Paluh",
+      "team": "w7m esports",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 10.0,
+      "vertical": 10.0,
+      "multiplier": 0.02,
+      "fov": 88.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 28,
+        "2.5x": 49,
+        "3.5x": 49,
+        "5x": 50,
+        "12x": 77
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": ""
+    },
+    {
+      "id": "mowwwgli-twisted-minds",
+      "name": "Mowwwgli",
+      "team": "Twisted Minds",
+      "country": "France",
+      "region": "Europe",
+      "dpi": 400,
+      "horizontal": 12.0,
+      "vertical": 12.0,
+      "multiplier": null,
+      "fov": 84.0,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 40,
+        "2.5x": 40,
+        "3.5x": 40,
+        "5x": 40,
+        "12x": 40
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "The source lists a mouse multiplier of 0.002, which does not fit the other values, so it is left unknown."
+    },
+    {
+      "id": "lagonis-wildcard-gaming",
+      "name": "Lagonis",
+      "team": "Wildcard Gaming",
+      "country": "Brazil",
+      "region": "South America",
+      "dpi": 400,
+      "horizontal": 9.0,
+      "vertical": 9.0,
+      "multiplier": 0.02,
+      "fov": 84.0,
+      "aspectRatio": null,
+      "resolution": null,
+      "pollingRate": 1000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 24,
+        "2.5x": 60,
+        "3.5x": 60,
+        "5x": 60,
+        "12x": 60
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net - Rainbow Six Siege Pro Settings and Gear List",
+        "url": "https://prosettings.net/lists/rainbow-six-siege/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-12-03",
+      "notes": "Resolution and aspect ratio were cut off in the retrieved copy of the source and are left unknown."
+    },
+    {
+      "id": "beaulo",
+      "name": "Beaulo",
+      "was": [
+        "creator:beaulo"
+      ],
+      "team": null,
+      "country": null,
+      "region": null,
+      "dpi": 800,
+      "horizontal": 38,
+      "vertical": 38,
+      "multiplier": 0.002,
+      "fov": 90,
+      "aspectRatio": "4:3",
+      "resolution": "2560x1440",
+      "pollingRate": 2000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 58,
+        "2.5x": 100,
+        "3.5x": 110,
+        "5x": 105,
+        "12x": 161
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net",
+        "url": "https://prosettings.net/players/beaulo/",
+        "retrieved": "2026-12-27"
+      },
+      "lastVerified": "2026-12-27",
+      "asOf": "2026-10-26",
+      "notes": ""
+    },
+    {
+      "id": "neptune",
+      "name": "Neptune",
+      "team": null,
+      "country": null,
+      "region": null,
+      "dpi": 1600,
+      "horizontal": 2.0,
+      "vertical": null,
+      "multiplier": null,
+      "fov": null,
+      "aspectRatio": null,
+      "resolution": null,
+      "pollingRate": null,
+      "windowsSensitivity": null,
+      "ads": null,
+      "verification": "unverified",
+      "source": {
+        "name": "gaming-st.com - R6 Siege pro sensitivity list (cites SensLab)",
+        "url": "https://gaming-st.com/pc-games/r6siege-pro-sensitivity-settings/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-10-10",
+      "notes": "Secondary aggregate listing a single sensitivity value (axis and multiplier not stated). Not checked against a primary source."
+    },
+    {
+      "id": "gaveni",
+      "name": "Gaveni",
+      "was": [
+        "creator:gaveni"
+      ],
+      "team": null,
+      "country": null,
+      "region": null,
+      "dpi": 800,
+      "horizontal": 4,
+      "vertical": 4,
+      "multiplier": 0.02,
+      "fov": 84,
+      "aspectRatio": "4:3",
+      "resolution": "1920x1080",
+      "pollingRate": null,
+      "windowsSensitivity": null,
+      "ads": {
+        "1x": 35,
+        "2.5x": 59,
+        "3.5x": 62,
+        "5x": 63,
+        "12x": 97
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "their YouTube video",
+        "url": "https://www.youtube.com/watch?v=PhlfQ8Cso6c",
+        "retrieved": "2026-12-27"
+      },
+      "lastVerified": "2026-12-27",
+      "asOf": "2026-05-24",
+      "notes": ""
+    },
+    {
+      "id": "gunnar",
+      "name": "Gunnar",
+      "team": null,
+      "country": null,
+      "region": null,
+      "dpi": 800,
+      "horizontal": 5.0,
+      "vertical": null,
+      "multiplier": null,
+      "fov": null,
+      "aspectRatio": null,
+      "resolution": null,
+      "pollingRate": null,
+      "windowsSensitivity": null,
+      "ads": null,
+      "verification": "unverified",
+      "source": {
+        "name": "gaming-st.com - R6 Siege pro sensitivity list (cites SensLab)",
+        "url": "https://gaming-st.com/pc-games/r6siege-pro-sensitivity-settings/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-10-10",
+      "notes": "Secondary aggregate listing a single sensitivity value (axis and multiplier not stated). Not checked against a primary source."
+    },
+    {
+      "id": "dream",
+      "name": "Dream",
+      "team": null,
+      "country": null,
+      "region": null,
+      "dpi": 800,
+      "horizontal": 6.0,
+      "vertical": null,
+      "multiplier": null,
+      "fov": null,
+      "aspectRatio": null,
+      "resolution": null,
+      "pollingRate": null,
+      "windowsSensitivity": null,
+      "ads": null,
+      "verification": "unverified",
+      "source": {
+        "name": "gaming-st.com - R6 Siege pro sensitivity list (cites SensLab)",
+        "url": "https://gaming-st.com/pc-games/r6siege-pro-sensitivity-settings/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-10-10",
+      "notes": "Secondary aggregate listing a single sensitivity value (axis and multiplier not stated). Not checked against a primary source."
+    },
+    {
+      "id": "snake",
+      "name": "Snake",
+      "team": null,
+      "country": null,
+      "region": null,
+      "dpi": 400,
+      "horizontal": 13.0,
+      "vertical": null,
+      "multiplier": null,
+      "fov": null,
+      "aspectRatio": null,
+      "resolution": null,
+      "pollingRate": null,
+      "windowsSensitivity": null,
+      "ads": null,
+      "verification": "unverified",
+      "source": {
+        "name": "gaming-st.com - R6 Siege pro sensitivity list (cites SensLab)",
+        "url": "https://gaming-st.com/pc-games/r6siege-pro-sensitivity-settings/",
+        "retrieved": "2026-12-03"
+      },
+      "lastVerified": "2026-10-10",
+      "notes": "Secondary aggregate listing a single sensitivity value (axis and multiplier not stated). Not checked against a primary source."
+    },
+    {
+      "id": "ambi",
+      "name": "Ambi",
+      "was": [
+        "creator:ambir6"
+      ],
+      "team": null,
+      "country": null,
+      "region": null,
+      "dpi": 800,
+      "horizontal": 12,
+      "vertical": 12,
+      "multiplier": 0.02,
+      "fov": 84,
+      "aspectRatio": "4:3",
+      "resolution": null,
+      "pollingRate": null,
+      "windowsSensitivity": null,
+      "ads": {
+        "1x": 42,
+        "2.5x": 42
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "R6Sens",
+        "url": "https://www.r6sens.com/player/122",
+        "retrieved": "2026-12-27"
+      },
+      "lastVerified": "2026-12-27",
+      "asOf": "2026-10-20",
+      "notes": ""
+    },
+    {
+      "id": "itsspoit",
+      "name": "Spoit",
+      "was": [
+        "creator:itsspoit"
+      ],
+      "team": null,
+      "country": null,
+      "region": null,
+      "dpi": 1600,
+      "horizontal": 60,
+      "vertical": 60,
+      "multiplier": 0.001,
+      "fov": 89,
+      "aspectRatio": "3:2",
+      "resolution": "1920x1080",
+      "pollingRate": 2000,
+      "windowsSensitivity": 6,
+      "ads": {
+        "1x": 35,
+        "2.5x": 65,
+        "3.5x": 75,
+        "5x": 85,
+        "12x": 90
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "ProSettings.net",
+        "url": "https://prosettings.net/players/spoit/",
+        "retrieved": "2026-12-27"
+      },
+      "lastVerified": "2026-12-27",
+      "asOf": "2026-12-07",
+      "notes": ""
+    },
+    {
+      "id": "stompgoat",
+      "name": "stompgoat",
+      "was": [
+        "creator:stompgoat"
+      ],
+      "team": null,
+      "country": null,
+      "region": null,
+      "dpi": 800,
+      "horizontal": 6,
+      "vertical": 6,
+      "multiplier": 0.02,
+      "fov": 90,
+      "aspectRatio": "4:3",
+      "resolution": null,
+      "pollingRate": null,
+      "windowsSensitivity": null,
+      "ads": {
+        "1x": 37,
+        "2.5x": 61
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "R6Sens",
+        "url": "https://www.r6sens.com/player/7",
+        "retrieved": "2026-12-27"
+      },
+      "lastVerified": "2026-12-27",
+      "asOf": "2026-12-15",
+      "notes": ""
+    },
+    {
+      "id": "xkobelax",
+      "name": "Kobelax",
+      "was": [
+        "creator:xkobelax"
+      ],
+      "team": null,
+      "country": null,
+      "region": null,
+      "dpi": 800,
+      "horizontal": 5,
+      "vertical": 5,
+      "multiplier": 0.02,
+      "fov": null,
+      "aspectRatio": null,
+      "resolution": null,
+      "pollingRate": null,
+      "windowsSensitivity": null,
+      "ads": {
+        "1x": 35,
+        "2.5x": 64
+      },
+      "verification": "sourced",
+      "source": {
+        "name": "their chat commands",
+        "url": "https://nightbot.tv/t/xkobelax/commands?search=sens",
+        "retrieved": "2026-12-27"
+      },
+      "lastVerified": "2026-12-27",
+      "notes": ""
+    }
+  ]
+}

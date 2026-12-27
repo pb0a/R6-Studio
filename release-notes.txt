@@ -1,0 +1,125 @@
+R6 STUDIO 1.1
+=============
+
+WHAT TO RUN
+  R6 STUDIO.exe                  One file. Double-click it - no installer, no other files needed.
+                                 You can send just this file to someone; it carries everything it needs.
+                                 The first start shows a small "Preparing for first start" window for a
+                                 few seconds while it unpacks to %LOCALAPPDATA%\R6 STUDIO\runtime.
+                                 Later starts are immediate.
+
+  R6 STUDIO (portable folder)\   The same app as a normal folder; start R6Studio.exe inside it.
+  R6 STUDIO 1.1 portable.zip     That folder as a zip.
+
+  Use either one. Both keep your settings, presets, themes, profiles and backups in
+  %APPDATA%\R6 STUDIO, so you can switch between them or update without losing anything.
+  Settings from version 1.0 are picked up automatically.
+
+  Needs Windows 10 (version 1809 or newer) or Windows 11, 64-bit. Rainbow Six Siege does not have
+  to be installed for the app to open.
+
+  Windows may show "Windows protected your PC" for a new unsigned program:
+  click "More info" > "Run anyway". On Windows 11 PCs with "Smart App Control" switched on,
+  unsigned programs are blocked completely (Windows Security > App & browser control).
+
+  SENDING IT: email services block .exe files (even inside a .zip). Share it with a cloud-drive
+  link (OneDrive, Google Drive, Dropbox) or a chat app that allows ~13 MB files.
+
+NEW IN 1.1
+  - Best settings: Reaz and Curb are new among the content creators, Curb with a whole settings file.
+  - Ambi, Spoit, Alem4oR6, Benjamaster, Doki, Shaiiko, stompgoat, Kobelax, Gaveni and Beaulo are now
+    with the pros, each once, with their newest settings.
+
+NEW IN 1.0
+  - Cleaner: less text everywhere, no big ring on Home, a new icon.
+  - Best settings (was Pro settings) has 61 content creators next to the pros.
+  - Settings of pros, creators and the community can't be changed by anyone. Copy them to your presets
+    and change them there. Presets have Import and Export.
+  - Two clicks change every account. The second question is gone.
+  - Community: post your GameSettings.ini and use what others posted.
+  - Recommended buys: gear other players recommend, with a picture and a link.
+  - Friends is gone. What you added yourself is under "Added by you".
+  - Appearance has a button that puts everything there back to normal.
+  - The ? tab says who made this.
+  - Updates has its own tab: see your version, get the newest one, or go back to an earlier one.
+    If you go back, R6 Studio stops updating by itself until you take the newest version again.
+  - Accounts show their real name instead of "Account 19". The names come from fatassboa.com, once.
+    You can turn that off in Settings.
+
+NEW IN 1.5.0
+  - Only the scopes Siege has now: 1.0x, 2.5x, 3.5x, 5.0x and 8.0x. The old 1.5x, 2.0x, 3.0x, 4.0x and
+    12.0x are gone. The 3.5x slider now really reaches the game (Siege stores it under the old 4x name).
+  - "Change FOV and resolution" on Home changes the field of view, resolution, window and aspect ratio in
+    the game. Siege ignores the resolution in a borderless window, so R6 Studio offers fullscreen with it.
+  - Aspect ratios from pros and presets now reach the game too.
+  - If Siege is open, a change waits until you close it, because Siege would write over it.
+  - Mouse travel in cm for hipfire and every scope: on Home, on the Sensitivity page, for pros and presets,
+    and before you apply anything.
+  - "Edit values" can put your values in the game right away.
+
+NEW IN 1.4.0
+  - R6 Studio updates itself. It looks for a new version when you open it and every 4 hours, gets it
+    in the background and uses it the next time you open the app. Settings > About shows it and has a
+    switch to turn it off. The portable folder does not update itself; use the single file for that.
+  - Only versions signed with R6 Studio's own key are accepted, and the version you had is kept, so
+    you can go back.
+
+NEW IN 1.3.0
+  - The tabs are back along the bottom of the window, flatter and calmer than before.
+  - Black and white is the look you start with. Viper, Midnight and the other themes are still under
+    Appearance.
+  - Corners are square. Appearance has a slider from 1 (square) to 100 (round) that changes panels,
+    buttons, text boxes, switches, sliders and messages together.
+  - The first start after updating moves the standard look to the new one once. A theme you picked or
+    made yourself, your colours, a corner size you chose and your background picture stay.
+  - Appearance: corners and animations are now at the top of the first tab.
+
+NEW IN 1.2.0
+  A new look
+  - New default theme called Viper: dark green with amber, its own letters and a side menu instead of
+    the bar at the bottom. The 18 themes you had are still there under Appearance.
+    The first start after updating moves the standard look to Viper once. A theme you made or picked
+    yourself, your colours and your background picture stay as they are.
+  - Home shows one big number: how many cm of mouse one full turn takes. Next to it are your values,
+    your scopes, your accounts and the pros who turn about as far as you do.
+  - Home shows your last change to the game's files and can undo it with one click.
+  - Sensitivity: one slider from slower to faster, with the new values and the mouse travel under it.
+  - Pro settings and Presets are lists you can sort by mouse travel, with the details beside them.
+  - Game files (was INI Manager) shows only what is different, with plain names such as
+    "Field of view" next to the name in the file, and you pick setting by setting what you want.
+  - With many accounts: your main account comes first, and you can tick or untick all of them at once.
+  - Shorter, plainer wording everywhere.
+
+  Fixed
+  - The multiplier calculator button on Home opened the generator.
+  - Recent files on Home opened the wrong tab for profiles, backgrounds and data files.
+  - Five pro players had a published multiplier that gave an impossible sensitivity (330-670 cm/360).
+    It is now shown as unknown, so it can't be applied to your game by mistake.
+  - A background picture could cover only part of the window after the app started.
+  - After a change to your game's files, Home kept showing the old sensitivity.
+
+NEW IN 1.1.0
+  - Much faster: theme and colour changes ~20 ms instead of ~1 s, startup to first window ~0.25 s,
+    background image changes instant, fewer widgets and less memory.
+  - 18 themes, 26 accent colours in 3 shades, 24 colour roles, save / rename / duplicate /
+    delete / reset your own themes.
+  - Pro Settings: Recommended Settings at the top, Friends section, Community & Custom section,
+    category filters, Apply to INI on every profile, full configuration view.
+  - Add friends or recommended configs from INI, JSON or text files (Pro Settings > Add profile).
+  - Mouse DPI: when it is unknown (GameSettings.ini never stores it) the Sensitivity tab asks for it
+    with one-click common values; type it straight into the box and it is remembered from then on.
+    Any box showing "Unknown" can now simply be typed into.
+
+FIXED
+  - "File is inside a protected folder ... game files are never modified" when applying: if the game
+    folder had been set to Documents\My Games\Rainbow Six - Siege (your settings folder), every
+    GameSettings.ini there was refused. Only real game installations are protected now, Locate game
+    no longer accepts the settings folder, and a wrong setting is corrected automatically on start.
+  - When Windows blocks a change (file in use by the game, no permission, Windows Security's
+    Controlled folder access, disk full) the message now says exactly that and how to fix it;
+    nothing is changed in that case.
+
+SAFETY
+  R6 STUDIO only edits your own GameSettings.ini files, always shows a preview first and backs up
+  every file before changing it. It never touches game files or anti-cheat components.
+  Not affiliated with Ubisoft.
